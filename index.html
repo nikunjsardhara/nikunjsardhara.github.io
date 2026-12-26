@@ -203,7 +203,7 @@
     .project:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:var(--border-strong)}
     .project .cat{font-size:.74rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--clay-dark);margin-bottom:10px}
     .project h3{font-size:1.25rem;margin-bottom:9px}
-    .project p{color:var(--muted);font-size:.94rem;flex:1}
+    .project > p:not(.cat){color:var(--muted);font-size:.94rem;flex:1}
     .project-tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:18px 0}
     .project-tags li{font-size:.75rem;font-weight:600;color:#4a463f;background:var(--bg);border:1px solid var(--border);padding:4px 10px;border-radius:999px}
     .project-link{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.92rem;color:var(--clay-dark)}
@@ -506,14 +506,6 @@
           </article>
 
           <article class="project reveal">
-            <p class="cat">Generative AI · Travel</p>
-            <h3>AI-Powered Vacation Planner</h3>
-            <p>End-to-end AI application generating personalised travel itineraries by orchestrating multiple LLM models through Dify and OpenRouter.</p>
-            <ul class="project-tags"><li>Dify</li><li>OpenRouter</li><li>Next.js</li><li>PostgreSQL</li></ul>
-            <a class="project-link" href="https://vacationplanner.travel/" target="_blank" rel="noopener noreferrer">View live project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-          </article>
-
-          <article class="project reveal">
             <p class="cat">FinTech · Insurance</p>
             <h3>RabbitCare Insurance Portal</h3>
             <p>Customer portal letting policyholders manage policies and submit claims online, with secure self-service insurance experiences at web scale.</p>
@@ -528,16 +520,7 @@
             <ul class="project-tags"><li>Node.js</li><li>Puppeteer</li><li>JavaScript</li><li>MySQL</li><li>PHP</li></ul>
             <a class="project-link" href="https://keyword.com/spyglass" target="_blank" rel="noopener noreferrer">View live project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
           </article>
-
-          <article class="project reveal">
-            <p class="cat">E-Commerce · SaaS</p>
-            <h3>15+ E-Commerce Platforms</h3>
-            <p>A portfolio of B2C and B2B storefronts including multi-vendor marketplaces, headless commerce and subscription billing, built over four years with Stealth Group.</p>
-            <ul class="project-tags"><li>React</li><li>Node.js</li><li>PostgreSQL</li><li>Elasticsearch</li><li>Stripe</li></ul>
-            <a class="project-link" href="#experience">See experience <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
-          </article>
         </div>
-        <p class="more-note">50+ projects delivered in total. <a href="https://github.com/nikunjsardhara" target="_blank" rel="noopener noreferrer">Explore more on GitHub <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:.75rem" aria-hidden="true"></i></a></p>
       </div>
     </section>
 
